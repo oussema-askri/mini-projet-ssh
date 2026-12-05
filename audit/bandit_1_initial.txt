@@ -1,0 +1,41 @@
+Run started:2026-12-05 22:06:39.715364+00:00
+
+Test results:
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'failed_password'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: sshdetect\models.py:23:22
+22	    # --- types exigés -------------------------------------------------------
+23	    FAILED_PASSWORD = "failed_password"
+24	    """Échec de mot de passe pour un utilisateur existant."""
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'failed_password_invalid_user'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: sshdetect\models.py:26:35
+25	
+26	    FAILED_PASSWORD_INVALID_USER = "failed_password_invalid_user"
+27	    """Échec de mot de passe pour un utilisateur qui n'existe pas."""
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 1935
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 2
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 2
+		High: 0
+Files skipped (0):

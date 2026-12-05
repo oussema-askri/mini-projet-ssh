@@ -1,0 +1,8 @@
+# Exécution
+pandas>=2.0
+matplotlib>=3.7
+# Bonus --ml (IsolationForest)
+scikit-learn>=1.3
+# Tests et audit
+pytest>=8
+bandit>=1.7
